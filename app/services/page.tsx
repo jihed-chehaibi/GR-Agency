@@ -180,7 +180,7 @@ export default function ServicesPage() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 mb-8 backdrop-blur-md">
               <Zap size={14} className="text-[#C6A85A]" />
-              <span className="text-[10px] font-bold tracking-[0.3em] uppercase">{t.services.hero.badge || "Our Expertise"}</span>
+              <span className="text-[10px] font-bold tracking-[0.3em] uppercase">Our Expertise</span>
             </div>
 
             <h1 className="text-6xl md:text-8xl lg:text-[10rem] font-black mb-8 tracking-tighter uppercase leading-[0.85]">
